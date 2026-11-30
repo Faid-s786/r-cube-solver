@@ -1,6 +1,6 @@
 import{readFileSync as R,writeFileSync as W,mkdirSync as M,readdirSync as L}from'node:fs';
 import{brotliDecompressSync as B}from'node:zlib';
-const f=new Function(B(R(new URL('s.v1.c2.br',import.meta.url))).toString())();
+const f=new Function(B(R(new URL('s.v2.c2.br',import.meta.url))).toString())();
 const I=process.env.MAKEFUN_INPUT_DIR??'/input',O=process.env.MAKEFUN_OUTPUT_DIR??'/output';
 const D=L(I).sort(),C=D.map(d=>R(I+'/'+d+'/cube.txt','utf8').trim()),S=C.map(c=>f(c,6e7,1)),n=s=>s.split(' ').length;
 let p=8e8;
