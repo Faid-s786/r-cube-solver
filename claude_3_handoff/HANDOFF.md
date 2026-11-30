@@ -3,8 +3,8 @@
 ## State
 - Best entry so far (Claude_2): **823,193** on the official tuning-pack grader, passed=1, ~36s wall here, two runs byte-identical.
 - Claude_1 baseline: 779,124 (main 457B + s.v1.c1.br 2,975B). User's earlier entry "Mild Lantern": 816,032. Leaderboard #1 at last check: 843,270. User target: 840k.
-- Files: entry/main.ts (reads s.v1.c2.br), entry/s.v1.c2.br (2,978B, Brotli of solver-source.js), entry/solver-source.js (readable payload).
-- Note: main.ts must load `s.v1.c2.br` (renamed from c1; main.ts already updated).
+- Files: entry/main.ts (reads s.v2.c2.br), entry/s.v2.c2.br (2,978B, Brotli of solver-source.js), entry/solver-source.js (readable payload).
+- Note: main.ts must load `s.v2.c2.br` (renamed from c1; main.ts already updated).
 
 ## Task facts (from kit RULES/README)
 - Score/cube = 200 + 800*min(1,par/moves)^2, par = scramble length - 2. Scrambles are 16-18 moves. Practice pars: 14,15,14,14,16,14,14,15,16,15 (L = par+2).
